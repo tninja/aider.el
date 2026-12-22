@@ -4,7 +4,7 @@ Aider is no longer actively updated, so development on aider.el has also stopped
 
 Building on the lessons learned from developing aider.el, it makes swapping the underlying AI coding CLI backend effortless while keeping your Emacs workflow and muscle memory intact. Even as the best models and agents keep changing, you can switch to a new AI coding CLI at low cost without losing productivity.
 
-It supports >= 14 popular AI coding CLIs—including Codex, Claude, Antigravity, Pi, and more—and still supports Aider as well. It is currently evolving toward an Emacs multi-agent workbench (see the Beyond switching agents section). The author uses and improves it every day, and it's available on MELPA. Give it a try!
+It supports >= 14 popular AI coding CLIs—including Codex, Claude, Antigravity, Pi, and more—and still have basic support to Aider as well. It is currently evolving toward an Emacs multi-agent workbench (see the Beyond switching agents section). The author uses and improves it every day, and it's available on MELPA. Give it a try!
 
 #+TITLE: AI assisted programming in Emacs with Aider 
 
